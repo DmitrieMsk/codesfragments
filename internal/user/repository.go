@@ -15,7 +15,7 @@ func NewUserRepository(db *sqlx.DB) *UserRepo {
 }
 
 func (u *UserRepo) GetAll() *[]User {
-	rows, err := u.db.Query("select * from test_table3")
+	rows, err := u.db.Query("select * from test_table2")
 	if err != nil {
 		fmt.Println("ошибка select: ", err)
 	}
